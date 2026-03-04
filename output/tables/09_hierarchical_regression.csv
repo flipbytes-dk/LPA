@@ -1,0 +1,7 @@
+block,r_squared,adj_r_squared,df_resid,AIC,BIC,r_sq_change
+"Block 1: Affective (JS, OC)",0.0441,0.041,623,352.8,370.5,0.0441
+Block 2: + Contextual (JE),0.1044,0.1,622,314,336.2,0.060300000000000006
+"Block 3: + Calculative (JAlt, JP)",0.2046,0.1982,620,243.7,274.8,0.1002
+Block 4: + PWS Segment,0.2243,0.2142,617,234,278.4,0.019699999999999995
+Block 5: + LPA Profile,0.2631,0.2512,615,205.9,259.1,0.0388
+Block 6: + Trend Scores,0.2987,0.2815,610,184.9,260.4,0.03560000000000002
